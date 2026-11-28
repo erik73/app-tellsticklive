@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/erik73/base-python/amd64:5.0.13
+ARG BUILD_FROM=ghcr.io/erik73/base-python/amd64:5.0.14
 # hadolint ignore=DL3006
 FROM ${BUILD_FROM}
 
